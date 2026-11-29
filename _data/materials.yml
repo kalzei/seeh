@@ -363,6 +363,26 @@
   type: pptx
   date: 2026-11-10
 
+- id: s5-geo-6
+  class: s5
+  subject: geo
+  unit: 1
+  title: { el: "", en: "Presentation 6" }
+  description: { el: "", en: "Unit Recap for the B-test" }
+  file: materials/s5/geo/6.EN_S5Geo_FeedingTheWorld_L7_Recap_BTest.pptx
+  type: pptx
+  date: 2026-11-29
+
+- id: s5-geo-7
+  class: s5
+  subject: geo
+  unit: 2
+  title: { el: "", en: "Presentation 7" }
+  description: { el: "", en: "Dynamic Landscapes: Forces and Weathering" }
+  file: materials/s5/geo/7.EN_S5Geo_DynamicLandscapes_L1_ForcesWeathering.pptx
+  type: pptx
+  date: 2026-11-29
+
 - id: s6-geo-1
   class: s6
   subject: geo
