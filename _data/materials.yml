@@ -113,6 +113,16 @@
   type: pptx
   date: 2026-11-22
 
+- id: s2-isc-12
+  class: s2
+  subject: isc
+  unit: 1
+  title: { el: "", en: "Presentation 12" }
+  description: { el: "", en: "Telescopes: Seeing Far-Away Worlds" }
+  file: materials/s2/isc/12.EN_S2ISC_Light_L12_Telescopes.pptx
+  type: pptx
+  date: 2026-11-30
+
 - id: s3-isc-0
   class: s3
   subject: isc
