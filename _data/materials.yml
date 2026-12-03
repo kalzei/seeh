@@ -313,6 +313,16 @@
   type: pptx
   date: 2026-11-10
 
+- id: s4-bio-btest
+  class: s4
+  subject: bio
+  unit: 2
+  title: { el: "Επανάληψη B Test", en: "" }
+  description: { el: "Ενότητες 1–2: Κύτταρα, οργανίδια και μόρια της ζωής.", en: "" }
+  file: materials/s4/bio/9.EL_Bio_BTest_Revision.pptx
+  type: pptx
+  date: 2026-12-03
+
 - id: s5-geo-0
   class: s5
   subject: geo
