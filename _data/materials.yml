@@ -573,6 +573,36 @@
   type: pptx
   date: 2026-10-31
 
+- id: s6-sts-8
+  class: s6
+  subject: sts
+  unit: 1
+  title: { el: "Παρουσίαση 8", en: "" }
+  description: { el: "Ετικέτες τροφίμων και σήματα πιστοποίησης", en: "" }
+  file: materials/s6/sts/8.EL_Topic1_P8_FoodLabels.pptx
+  type: pptx
+  date: 2026-12-03
+
+- id: s6-sts-9
+  class: s6
+  subject: sts
+  unit: 1
+  title: { el: "Παρουσίαση 9", en: "" }
+  description: { el: "Συστατικά και διατροφικός πίνακας", en: "" }
+  file: materials/s6/sts/9.EL_Topic1_P9_NutritionLabels.pptx
+  type: pptx
+  date: 2026-12-03
+
+- id: s6-sts-btest1
+  class: s6
+  subject: sts
+  unit: 1
+  title: { el: "Επανάληψη B Test 1", en: "" }
+  description: { el: "Επανάληψη Θέματος 1 (μαθήματα 1–9)", en: "" }
+  file: materials/s6/sts/BTest1.EL_Topic1_Revision.pptx
+  type: pptx
+  date: 2026-12-03
+
 - id: s6-sts-1-en
   class: s6
   subject: sts
@@ -642,6 +672,36 @@
   file: materials/s6/sts/7.EN_Topic1_P7_FoodSafety.pptx
   type: pptx
   date: 2026-10-31
+
+- id: s6-sts-8-en
+  class: s6
+  subject: sts
+  unit: 1
+  title: { el: "", en: "Presentation 8" }
+  description: { el: "", en: "Food labels and certification schemes" }
+  file: materials/s6/sts/8.EN_Topic1_P8_FoodLabels.pptx
+  type: pptx
+  date: 2026-12-03
+
+- id: s6-sts-9-en
+  class: s6
+  subject: sts
+  unit: 1
+  title: { el: "", en: "Presentation 9" }
+  description: { el: "", en: "Ingredients and nutrition tables" }
+  file: materials/s6/sts/9.EN_Topic1_P9_NutritionLabels.pptx
+  type: pptx
+  date: 2026-12-03
+
+- id: s6-sts-btest1-en
+  class: s6
+  subject: sts
+  unit: 1
+  title: { el: "", en: "B Test 1 Revision" }
+  description: { el: "", en: "Topic 1 revision (lessons 1–9)" }
+  file: materials/s6/sts/BTest1.EN_Topic1_Revision.pptx
+  type: pptx
+  date: 2026-12-03
 
 - id: s7-sts-0
   class: s7
