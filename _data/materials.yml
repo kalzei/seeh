@@ -862,3 +862,13 @@
   file: materials/s7/sts/12.EN_ClimateChange_P12_ExtinctionAndFiveDrivers.pptx
   type: pptx
   date: 2026-11-23
+
+- id: s7-sts-13
+  class: s7
+  subject: sts
+  unit: 1
+  title: { el: "", en: "B1 Revision" }
+  description: { el: "", en: "Climate Change & Biodiversity: notes, practice questions and answers" }
+  file: materials/s7/sts/13.EN_ClimateChange_B1_Revision.pptx
+  type: pptx
+  date: 2026-12-04
