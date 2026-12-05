@@ -123,6 +123,16 @@
   type: pptx
   date: 2026-11-30
 
+- id: s2-isc-13
+  class: s2
+  subject: isc
+  unit: 1
+  title: { el: "", en: "Presentation 13" }
+  description: { el: "", en: "Microscopes: Seeing the Tiny" }
+  file: materials/s2/isc/13.EN_S2ISC_Light_L13_Microscopes.pptx
+  type: pptx
+  date: 2026-12-05
+
 - id: s3-isc-0
   class: s3
   subject: isc
@@ -252,6 +262,16 @@
   file: materials/s3/isc/11.EL_Electrostatics_P2_WaysOfCharging.pptx
   type: pptx
   date: 2026-11-22
+
+- id: s3-isc-13
+  class: s3
+  subject: isc
+  unit: 1
+  title: { el: "Παρουσίαση 13", en: "" }
+  description: { el: "Ο κεραυνός: η μεγαλύτερη σπίθα", en: "" }
+  file: materials/s3/isc/12.EL_Electrostatics_P3_Lightning.pptx
+  type: pptx
+  date: 2026-12-05
 
 - id: s4-bio-0
   class: s4
