@@ -143,6 +143,16 @@
   type: pptx
   date: 2026-12-14
 
+- id: s2-isc-13b
+  class: s2
+  subject: isc
+  unit: 1
+  title: { el: "", en: "Light Revision" }
+  description: { el: "", en: "Key ideas and quizzes, with answers after each quiz" }
+  file: materials/s2/isc/13b.EN_S2ISC_Light_Revision.pptx
+  type: pptx
+  date: 2026-12-14
+
 - id: s3-isc-0
   class: s3
   subject: isc
