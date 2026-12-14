@@ -942,3 +942,13 @@
   file: materials/s7/sts/13.EN_ClimateChange_B1_Revision.pptx
   type: pptx
   date: 2026-12-04
+
+- id: s7-sts-14
+  class: s7
+  subject: sts
+  unit: 1
+  title: { el: "", en: "Presentation 14" }
+  description: { el: "", en: "Why Is Life Disappearing? The Five Drivers, with Examples" }
+  file: materials/s7/sts/14.EN_ClimateChange_P13_FiveDriversWithExamples.pptx
+  type: pptx
+  date: 2026-12-14
