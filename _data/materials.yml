@@ -703,6 +703,16 @@
   type: pptx
   date: 2026-12-03
 
+- id: s6-sts-10
+  class: s6
+  subject: sts
+  unit: 1
+  title: { el: "Παρουσίαση 10", en: "" }
+  description: { el: "Διαφήμιση τροφίμων: ποιος αποφασίζει τι είναι «υγιεινό»;", en: "" }
+  file: materials/s6/sts/10.EL_Topic1_P10_FoodAdvertising.pptx
+  type: pptx
+  date: 2026-12-14
+
 - id: s6-sts-1-en
   class: s6
   subject: sts
@@ -802,6 +812,16 @@
   file: materials/s6/sts/BTest1.EN_Topic1_Revision.pptx
   type: pptx
   date: 2026-12-03
+
+- id: s6-sts-10-en
+  class: s6
+  subject: sts
+  unit: 1
+  title: { el: "", en: "Presentation 10" }
+  description: { el: "", en: "Food advertising: who decides what is healthy?" }
+  file: materials/s6/sts/10.EN_Topic1_P10_FoodAdvertising.pptx
+  type: pptx
+  date: 2026-12-14
 
 - id: s7-sts-0
   class: s7
