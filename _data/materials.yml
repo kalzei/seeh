@@ -279,9 +279,19 @@
   unit: 1
   title: { el: "Παρουσίαση 13", en: "" }
   description: { el: "Ο κεραυνός: η μεγαλύτερη σπίθα", en: "" }
-  file: materials/s3/isc/12.EL_Electrostatics_P3_Lightning.pptx
+  file: materials/s3/isc/12.EL_Electrostatics_P3_Lightning_v2.pptx
   type: pptx
-  date: 2026-12-05
+  date: 2026-12-15
+
+- id: s3-isc-14
+  class: s3
+  subject: isc
+  unit: 1
+  title: { el: "Παρουσίαση 14", en: "" }
+  description: { el: "Το ηλεκτρικό κύκλωμα", en: "" }
+  file: materials/s3/isc/13.EL_Circuits_P1_ClosedCircuit.pptx
+  type: pptx
+  date: 2026-12-15
 
 - id: s4-bio-0
   class: s4
