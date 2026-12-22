@@ -143,6 +143,26 @@
   type: pptx
   date: 2026-12-14
 
+- id: s2-isc-14
+  class: s2
+  subject: isc
+  unit: 1
+  title: { el: "", en: "Presentation 14" }
+  description: { el: "", en: "What Does Life Need?" }
+  file: materials/s2/isc/14.EN_S2ISC_Life_L1_WhatLifeNeeds.pptx
+  type: pptx
+  date: 2026-12-22
+
+- id: s2-isc-15
+  class: s2
+  subject: isc
+  unit: 1
+  title: { el: "", en: "Presentation 15" }
+  description: { el: "", en: "Who Is LUCA?" }
+  file: materials/s2/isc/15.EN_S2ISC_Life_L2_WhoIsLUCA.pptx
+  type: pptx
+  date: 2026-12-22
+
 - id: s3-isc-0
   class: s3
   subject: isc
