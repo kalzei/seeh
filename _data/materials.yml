@@ -313,6 +313,16 @@
   type: pptx
   date: 2026-12-15
 
+- id: s3-isc-15
+  class: s3
+  subject: isc
+  unit: 1
+  title: { el: "Παρουσίαση 15", en: "" }
+  description: { el: "Σε σειρά ή παράλληλα;", en: "" }
+  file: materials/s3/isc/14.EL_Circuits_P2_SeriesParallel.pptx
+  type: pptx
+  date: 2026-12-22
+
 - id: s4-bio-0
   class: s4
   subject: bio
