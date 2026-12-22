@@ -393,6 +393,16 @@
   type: pptx
   date: 2026-12-03
 
+- id: s4-bio-6
+  class: s4
+  subject: bio
+  unit: 3
+  title: { el: "Παρουσίαση 6", en: "" }
+  description: { el: "Γονίδια και χρωμοσώματα.", en: "" }
+  file: materials/s4/bio/6.EL_Bio_Unit3_L1_GenesAndChromosomes.pptx
+  type: pptx
+  date: 2026-12-22
+
 - id: s5-geo-0
   class: s5
   subject: geo
