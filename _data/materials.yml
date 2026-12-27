@@ -503,6 +503,46 @@
   type: pptx
   date: 2026-12-14
 
+- id: s5-geo-11
+  class: s5
+  subject: geo
+  unit: 2
+  title: { el: "", en: "Presentation 11" }
+  description: { el: "", en: "Steep Coasts and Coastal Protection" }
+  file: materials/s5/geo/11.EN_S5Geo_DynamicLandscapes_L5-L6_Coasts.pptx
+  type: pptx
+  date: 2026-12-27
+
+- id: s5-geo-13
+  class: s5
+  subject: geo
+  unit: 2
+  title: { el: "", en: "Presentation 13" }
+  description: { el: "", en: "River Landscapes" }
+  file: materials/s5/geo/13.EN_S5Geo_DynamicLandscapes_L7_RiverLandscapes.pptx
+  type: pptx
+  date: 2026-12-27
+
+- id: s5-geo-14
+  class: s5
+  subject: geo
+  unit: 2
+  title: { el: "", en: "Presentation 14" }
+  description: { el: "", en: "Mountains and Glaciers" }
+  file: materials/s5/geo/14.EN_S5Geo_DynamicLandscapes_L8_MountainsGlaciers.pptx
+  type: pptx
+  date: 2026-12-27
+
+- id: s5-geo-15
+  class: s5
+  subject: geo
+  unit: 2
+  title: { el: "", en: "Presentation 15" }
+  description: { el: "", en: "Dynamic Landscapes B-test Recap" }
+  file: materials/s5/geo/15.EN_S5Geo_DynamicLandscapes_L9_Recap_BTest.pptx
+  type: pptx
+  date: 2026-12-27
+
 - id: s6-geo-1
   class: s6
   subject: geo
